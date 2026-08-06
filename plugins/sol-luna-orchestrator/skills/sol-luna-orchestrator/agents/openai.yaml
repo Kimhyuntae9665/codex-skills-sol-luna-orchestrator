@@ -1,0 +1,7 @@
+interface:
+  display_name: "Sol Luna Orchestrator"
+  short_description: "Configure Codex with Sol leading Luna Max workers"
+  default_prompt: "Use $sol-luna-orchestrator to configure and verify Sol as the root orchestrator and Luna Max as the worker model."
+
+policy:
+  allow_implicit_invocation: true

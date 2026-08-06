@@ -1,0 +1,20 @@
+{
+  "name": "sol-luna-orchestrator",
+  "interface": {
+    "displayName": "Sol Luna Orchestrator"
+  },
+  "plugins": [
+    {
+      "name": "sol-luna-orchestrator",
+      "source": {
+        "source": "local",
+        "path": "./plugins/sol-luna-orchestrator"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

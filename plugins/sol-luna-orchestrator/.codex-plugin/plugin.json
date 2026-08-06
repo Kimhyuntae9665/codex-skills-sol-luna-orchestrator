@@ -1,0 +1,35 @@
+{
+  "name": "sol-luna-orchestrator",
+  "version": "1.0.0",
+  "description": "Safely configure Codex with Sol as the root orchestrator and Luna Max as the worker model.",
+  "author": {
+    "name": "Kim Hyuntae",
+    "url": "https://github.com/Kimhyuntae9665"
+  },
+  "homepage": "https://github.com/Kimhyuntae9665/codex-skills-sol-luna-orchestrator#readme",
+  "repository": "https://github.com/Kimhyuntae9665/codex-skills-sol-luna-orchestrator",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "multi-agent",
+    "orchestration",
+    "gpt-5.6-sol",
+    "gpt-5.6-luna"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Sol Luna Orchestrator",
+    "shortDescription": "Run Sol as lead with Luna Max workers",
+    "longDescription": "Configure and verify a backed-up Codex setup where GPT-5.6 Sol owns orchestration and GPT-5.6 Luna Max handles bounded worker tasks.",
+    "developerName": "Kim Hyuntae",
+    "category": "Productivity",
+    "capabilities": [
+      "Write"
+    ],
+    "websiteURL": "https://github.com/Kimhyuntae9665/codex-skills-sol-luna-orchestrator",
+    "defaultPrompt": [
+      "Configure Sol as my root orchestrator and Luna Max as the worker model.",
+      "Verify my Sol and Luna multi-agent Codex configuration."
+    ]
+  }
+}
